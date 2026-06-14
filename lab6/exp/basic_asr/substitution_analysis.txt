@@ -1,0 +1,220 @@
+ASR substitution analysis
+samples: 1000
+N: 17682
+S: 4024
+D: 280
+I: 269
+WER: 0.258625
+sub_rate: 0.227576
+del_rate: 0.015835
+ins_rate: 0.015213
+
+Top 40 substitution pairs (ref -> hyp):
+xie	xian	45
+yin	yi	39
+xiang	xia	36
+si	zi	36
+jin	ji	33
+yan	ye	25
+xiang	xiao	25
+xiao	xiang	24
+jie	jian	22
+dang	dao	22
+jin	jie	21
+shi	zhi	21
+ze	zi	20
+jiang	jia	20
+shao	shang	19
+jing	ji	19
+jin	jian	18
+jiao	jia	18
+chi	shi	17
+dai	dan	16
+bang	bao	16
+du	duo	16
+min	ming	16
+zhang	zhao	15
+ling	li	15
+qi	qing	14
+shuo	shu	14
+ye	yan	14
+yang	yao	14
+zheng	zhe	14
+qie	qian	14
+guang	guan	14
+ding	dian	14
+jiang	jiao	14
+dai	da	13
+gu	guo	13
+xiao	xia	13
+dong	dou	13
+bo	bu	13
+pai	hai	12
+
+Top 40 substituted reference tokens:
+jin	85	ji:33, jie:21, jian:18, jing:8, e:2
+xiang	65	xia:36, xiao:25, jiang:2, xian:1, jiao:1
+xie	59	xian:45, xi:5, xin:4, xing:2, jie:2
+jing	57	ji:19, jie:11, jian:11, jin:6, jiu:4
+qi	56	qing:14, ji:9, qian:8, xi:8, xing:6
+yin	48	yi:39, ye:7, yan:1, jiang:1
+shi	46	zhi:21, shui:6, chi:4, she:3, shu:3
+ji	45	jing:11, jie:11, jin:10, jian:6, yi:2
+xiao	40	xiang:24, xia:13, jiao:2, jiang:1
+jie	39	jian:22, ji:8, jin:4, lei:1, xie:1
+xi	39	xing:12, xin:12, ji:7, xie:3, hang:1
+si	37	zi:36, se:1
+xin	36	xi:12, xian:10, xie:4, ji:3, xing:1
+jiang	36	jia:20, jiao:14, jian:1, xiao:1
+de	34	dao:4, dou:3, bei:3, ben:2, ban:2
+ye	32	yan:14, yi:7, yin:4, hai:2, wan:1
+zhe	32	zheng:11, zhi:7, zhou:2, zhen:2, ren:2
+jiao	32	jia:18, jiang:10, bing:1, xian:1, zai:1
+le	30	lao:7, lun:5, lou:3, wan:2, de:2
+yan	30	ye:25, yin:1, ma:1, yi:1, ying:1
+xing	29	xian:9, xin:7, xi:5, jie:2, ji:2
+dai	29	dan:16, da:13
+shen	28	sheng:9, shi:9, shou:8, zhi:1, shang:1
+dou	27	de:9, deng:9, dong:3, dao:3, duan:2
+yi	25	ye:5, ying:4, yu:2, wen:1, huo:1
+zheng	25	zhe:14, zhou:4, zhuan:2, zhao:1, jian:1
+qin	25	qi:12, qian:8, qing:1, xing:1, jie:1
+ling	25	li:15, liu:6, lian:2, ying:1, lv:1
+sheng	24	shou:11, shang:4, shen:3, she:2, shi:1
+tou	24	tong:12, hou:2, tao:2, hao:1, kou:1
+dang	24	dao:22, da:1, deng:1
+bu	24	bo:7, fu:2, guo:2, wu:2, cuo:1
+yang	23	yao:14, ya:6, rang:2, zhe:1
+jian	23	jie:11, jin:4, xian:4, jiu:1, wei:1
+min	23	ming:16, mi:4, mian:3
+you	22	yong:9, yao:3, yi:3, qiao:1, ying:1
+shao	22	shang:19, zhang:2, tiao:1
+dian	22	di:10, ding:4, ye:3, dan:1, yan:1
+ding	22	dian:14, di:8
+dao	21	de:6, dang:6, da:4, ban:1, gang:1
+
+Top 40 predicted tokens in substitutions:
+zi	88
+ji	85
+xian	79
+yi	74
+jian	70
+ta	69
+jie	66
+xia	55
+guan	53
+shi	52
+de	51
+jia	49
+ye	47
+li	46
+zai	42
+xi	41
+qian	39
+shou	39
+zhe	39
+le	38
+hai	37
+tang	37
+dian	36
+dao	36
+guo	35
+zhi	35
+shang	34
+jing	33
+da	31
+xing	31
+tong	31
+zuo	30
+yao	30
+xiao	29
+xu	28
+duo	28
+men	27
+xin	27
+wen	26
+jin	26
+
+Top 40 deletions:
+yi	36
+you	15
+ye	12
+wu	9
+e	9
+ta	8
+wo	8
+ying	8
+an	7
+qi	7
+yu	5
+yao	5
+yuan	4
+ren	4
+yong	4
+ni	4
+ao	4
+yan	3
+ru	3
+peng	3
+chang	3
+yun	3
+ling	3
+jin	3
+jie	3
+ai	3
+le	3
+shi	2
+jing	2
+ming	2
+li	2
+o	2
+min	2
+pai	2
+la	2
+san	2
+nv	2
+kan	2
+xi	2
+wei	2
+
+Top 40 insertions:
+yi	30
+yu	15
+wu	11
+wang	7
+wen	7
+wo	7
+ye	6
+huo	5
+me	5
+le	5
+tong	5
+zi	5
+yuan	5
+shi	4
+zhe	4
+bu	4
+ying	4
+you	4
+wei	4
+guo	4
+zai	4
+de	4
+huang	3
+wan	3
+ji	3
+zuo	3
+ta	3
+zhi	3
+qi	3
+jia	2
+ge	2
+mao	2
+jiu	2
+hou	2
+dian	2
+di	2
+mi	2
+ne	2
+bei	2
+ran	2

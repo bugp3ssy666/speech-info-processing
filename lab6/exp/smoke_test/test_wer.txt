@@ -1,0 +1,6 @@
+split	test
+WER	1.000000
+S	4
+D	31
+I	0
+N	35
